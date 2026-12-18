@@ -1,5 +1,7 @@
 # AudiencIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25394680.svg)](https://doi.org/10.5281/zenodo.25394680)
+
 Prácticas de estadística de audiencias con datos propios y corrección por código. Aplicación web de un solo fichero.
 
 **Usar la app:** https://fborrasumh.github.io/audiencia/
@@ -85,7 +87,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F., Aparicio Baeza, J. y Amorós Cortés, F. J. (2026). *AudiencIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F., Aparicio Baeza, J. y Amorós Cortés, F. J. (2026). *AudiencIA* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25394680
 
 ## Licencia
 

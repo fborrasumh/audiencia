@@ -14,6 +14,7 @@ authors:
   - family-names: "Amorós Cortés"
     given-names: "Francisco Javier"
     affiliation: "Universidad Miguel Hernández de Elche"
+doi: "10.5281/zenodo.25394680"
 version: "1.0.0"
 date-released: "2026-12-18"
 url: "https://fborrasumh.github.io/audiencia/"
