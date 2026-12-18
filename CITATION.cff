@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "AudiencIA"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Aparicio Baeza"
+    given-names: "Juan"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-0867-0004"
+  - family-names: "Amorós Cortés"
+    given-names: "Francisco Javier"
+    affiliation: "Universidad Miguel Hernández de Elche"
+version: "1.0.0"
+date-released: "2026-12-18"
+url: "https://fborrasumh.github.io/audiencia/"
+repository-code: "https://github.com/fborrasumh/audiencia"
+license: MIT
